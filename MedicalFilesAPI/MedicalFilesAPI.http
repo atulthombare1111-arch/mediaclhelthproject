@@ -1,0 +1,6 @@
+@MedicalFilesAPI_HostAddress = http://localhost:5025
+
+GET {{MedicalFilesAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
